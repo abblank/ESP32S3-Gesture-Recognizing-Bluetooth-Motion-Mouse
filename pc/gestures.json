@@ -1,0 +1,38 @@
+{
+  "_说明": "手势编号 -> 操作；action: launch/url/text/minimize/close",
+  "1": {
+    "name": "画圆",
+    "action": "url",
+    "target": "https://baidu.com"
+  },
+  "2": {
+    "name": "上下",
+    "action": "url",
+    "target": "https://taobao.com"
+  },
+  "3": {
+    "name": "下上",
+    "action": "launch",
+    "target": "\"C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE\""
+  },
+  "4": {
+    "name": "语音y",
+    "action": "voice",
+    "target": ""
+  },
+  "5": {
+    "name": "t",
+    "action": "text",
+    "target": "淘宝"
+  },
+  "6": {
+    "name": "删除x",
+    "action": "keys",
+    "target": "ctrl+a|wait:500|backspace"
+  },
+  "7": {
+    "name": "enter",
+    "action": "keys",
+    "target": "enter"
+  }
+}
